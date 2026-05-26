@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="SnakeRemake/SnakeRemake.vcxproj" Id="aa4be154-b521-4a92-be60-2be2daf51ab1" />
+</Solution>
